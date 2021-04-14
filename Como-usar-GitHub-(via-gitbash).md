@@ -1,3 +1,5 @@
+Antes de tudo, baixe o git bash. Ele será uma interface terminal (_shell_, acredito eu) na qual rodaremos os comandos de controle de versão.
+
 O github disponibiliza uma pasta em que todos os arquivos se encontram. Recomendo que haja uma pasta pra cada tarefa.
 
 Para se utilizar o github, poucos comandos são necessários (nessa etapa):
